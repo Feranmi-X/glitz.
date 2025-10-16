@@ -1,0 +1,673 @@
+
+.hero{background-image: url(img/WhatsApp\ Image\ 2025-08-23\ at\ 09.18.35_1283f13b.jpg);
+background-size: cover;
+background-repeat: no-repeat;
+background-position: center;
+height: 900px;
+width: 100%;
+max-width: 100%;
+filter: brightness(80%);}
+
+.navbar {
+  display: flex;
+  justify-content: space-between; 
+  align-items: center;
+  padding: 10px 40px;
+  background: transparent; }
+
+
+.logo {
+  display: flex;
+  align-items: center;
+  font-size: 20px;
+  font-weight: bold;
+}
+
+.logo img {
+  height: 3vw;
+  margin-right: 10px;
+  border-radius: 10px;
+}
+
+ul{display: flex;
+flex-direction: row;
+gap: 20px;
+background-color: white;
+padding: 10px;
+border-radius: 30px;}
+
+
+li{display: flex;
+flex-direction: row;
+font-weight: 700;
+font-family:'Roboto' sans-serif;}
+
+
+.butt {display: block; 
+  padding: 5px;
+background-color:#5b3a29 ;
+border-radius: 10px;
+border: none;
+color: white;
+font-family: Arial, Helvetica, sans-serif;
+font-weight: 900;
+}
+
+button:hover{background-color: gray;
+cursor: pointer;
+transition: 2s;}
+
+
+
+
+.parent h1{font-size:4vw;}
+
+.parent p{max-width: 900px;}
+
+.bg{width: 80px;
+height: 30px;
+border-radius: 10px;
+border: none;
+background-color:#5b3a29 ;
+cursor: grab;
+margin-left: 20px;}
+
+.bg :hover{background-color: #555;
+transition: 2s;}
+
+.cta-btn {
+  display: inline-flex;       
+  gap: 10px;                   
+  background: white;
+  color: #5b3a29;             
+  border: none;
+  padding: 10px 20px;
+  border-radius: 50px;
+  font-size: 15px;
+  cursor: pointer;
+  font-weight: bold;
+  margin-left: 20px;
+  box-sizing: border-box;
+  
+}
+
+
+.arrow {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 30px;
+  height: 30px;
+  background: #5b3a29;   
+  color:white;
+  border-radius: 50%;
+  font-size: 16px;
+}
+
+h1{color:white;
+margin-left: 20px;} 
+
+
+h4{margin-left: 50px;
+color:white;
+font-size: 3.3vw;
+margin-bottom: -10px;
+
+}
+
+.parent p{width: 400px;
+margin-left: 20px;
+font-size: 1rem;
+font-weight: 800;
+color:white;
+font-family:'Roboto'sans-serif;
+
+line-height: 1.5;
+
+}
+
+.im{width: 120px;}
+
+.first{display: flex;
+flex-direction: row;
+margin-top: 50px;
+gap: 20px;
+background-color:rgb(237, 229, 206);
+margin-top: -10px;
+}
+
+.first img{width: 70px;
+
+margin-left: 30px;
+margin-top: 30px;}
+
+
+
+.container {
+    
+     flex-wrap: wrap;
+      gap: 40px;
+      max-width: 100000px;
+      margin-top: 15px;
+  
+      
+      
+    }
+    
+    .image-card {
+      position: relative;
+      border-radius: 16px;
+      overflow: hidden;
+      box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+      flex: 1;
+      display: flex;
+      justify-content: space-between;
+      
+    }
+
+    .image-card img {
+      width: 15%;
+      display: block;
+      height: 160px;
+      
+    }
+
+    .rating {
+      position: absolute;
+      top: 15px;
+      left: 15px;
+     background: white;
+      padding: 5px 12px;
+      border-radius: 20px;
+      font-size: 14px;
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      font-weight: 500;
+    }
+
+    .rating span {
+      color: gold;
+    }
+
+    
+    .content {
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+      flex: 1;
+      padding-left:150px ;
+    }
+
+    .content h2 {
+      font-size: 52px;
+      font-weight: 600;
+      color: #2c2c2c;
+    
+    }
+
+    .content p {
+      color: #555;
+      line-height: 1.6;
+      font-size: 15px;
+      font-family:'Roboto' 'sans-serif';
+      width: 400px; }
+
+    .btn {
+      padding: 10px 20px;
+      border: 1px solid #ccc;
+      border-radius: 25px;
+      background: white;
+      cursor: pointer;
+      font-size: 14px;
+      font-weight: 500;
+      transition: 0.3s;
+      align-self: flex-start;
+    }
+
+    .btn:hover {
+      background: #f1f1f1;
+    }
+ 
+    
+    
+  .more img{width: 200px;
+  display: flex;}
+
+  .more{display: flex;
+flex-direction: row;
+flex-wrap: wrap;
+gap: 80px;
+margin-top: 10px;
+background-color: rgb(237, 229, 206);
+margin-left: 60px;
+margin-right: 80px;
+padding-left:20px ;
+}
+
+.more h5,p{font-family: Arial, Helvetica, sans-serif;
+font-size: large;}
+
+.grd{display: flex;
+  gap: 30px;
+  background-color: rgb(237, 229, 206);
+  flex-wrap: wrap;}
+
+
+
+
+#sa{width: 140px;
+padding-top: 20px;}
+
+#sa1{width: 190px;
+  padding-top: 20px;
+}
+
+#sa2{width: 240px;
+padding-top: 20px;}
+ 
+
+.more h1{color: #5b3a29;}
+
+
+.pp{margin-left: 20px;
+font-family:'Roboto' 'sans-serif';
+font-size: large;
+max-width: 390px;}
+
+
+.more button{width: 90px;
+background-color: transparent;
+border:2px solid #5b3a29;
+height: 30px;
+border-radius: 20px;
+margin-left: 20px;}
+
+.video{width: 300px;
+height: 400px;
+margin-left: 20px;
+max-width: 400px;
+}
+
+.ff{display: flex;
+align-items: center;
+gap: 20px;}
+.bb{max-width: 7000px;}
+
+.bb button{color: #5b3a29;
+width: 100px;
+height: 30px;
+background-color: transparent;
+border: 1px solid #5b3a29;
+border-radius: 20px;}
+
+.ff h1{color: black;}
+
+.ff p{font-family: Arial, Helvetica, sans-serif;
+font-size: larger;}
+
+.rrr h4{color: black;
+}
+
+.from img{
+  width: 100px;
+  height: 150px;
+  padding: 20px;
+  border-radius: 70px;
+}
+
+
+.from{display: flex;
+flex-wrap: wrap;
+}
+
+.from h4{color: black;
+
+}
+
+#from{font-size: 18px;}
+
+
+footer{text-align: center;
+background-color:rgb(237, 229, 206);}
+
+a{text-decoration: none;
+color:black ;}
+
+
+.yt{background-image: url(img4/WhatsApp\ Image\ 2025-08-23\ at\ 14.16.10_f234a785.jpg);
+background-size: cover;
+background-repeat: no-repeat;
+background-position: center;
+padding: 50px;}
+
+.yt h2{font-size: x-large;
+font-family: Arial, Helvetica, sans-serif;}
+
+input{height: 30px;
+width: 200px;
+}
+.yt p{font-size: medium;
+font-weight: 800;}
+
+
+.grow img{width: 30px;
+border-radius: 15px;
+}
+.from{padding-left: 190px;}
+.from h4{font-size: 30px;}
+
+.grow{display: flex;
+flex-direction: row;
+gap: 190px;
+margin-top: 20px;
+justify-content: center;
+flex-wrap: wrap;
+}
+
+.grow span{color: #5b3a29;}
+
+
+
+@media  (min-width:200px) and (max-width:768px) {
+
+
+
+.hero{background-image: url(img/WhatsApp\ Image\ 2025-08-23\ at\ 09.18.35_1283f13b.jpg);
+background-size: cover;
+background-repeat: no-repeat;
+background-position: center;
+height: 400px;
+width: 100%;
+max-width: 100%;
+filter: brightness(80%);}
+
+.menu{font-size: 13px;}
+
+
+.butt{display: none;}
+
+.parent h1{font-size: 30px;}
+
+.cta-btn{width: 150px;
+font-size: 11px;
+margin-bottom: 18px;
+}
+
+
+.bg{display: none;}
+
+.parent h4{display: none;}
+
+.parent p{display: none;}
+
+.first img{ width:50px;}
+
+.first h3{font-size: 13px;}
+
+.first{margin-left: 30px;
+margin-right: 30px;
+padding-left: 10px;
+border-radius: 10px;}
+
+.first p{display: none;}
+
+.image-card img:nth-child(2),
+.image-card img:nth-child(3),
+.image-card  img:nth-child(4)
+
+{display: none; }
+
+.image-card img:nth-child(1),
+.image-card img:nth-child(5)
+{width: 40%;
+margin-top: 30px;}
+
+.content h2{font-size: 20px;
+margin-left: -120px;}
+
+.content p{margin-left: -120px;
+max-width: 300px;
+margin-top: -20px;}
+
+
+
+
+.btn{display: none;}
+
+.more h1{font-size: 24px;
+}
+
+.pp{width: 300px;
+margin-left: -60px;
+font-size: 17px;
+}
+
+.more button{display: none;}
+
+.more{background-color: transparent;}
+
+
+
+#sa{width: 60px;}
+
+#sa1{width: 80px;
+padding-left: 14px;
+padding-right: 10px;}
+
+#sa2{width: 69px;}
+
+
+  
+.grd{flex-direction: column;
+align-items: center;
+margin-top: -90px;
+max-height: 230px;
+padding-right: 250px;
+margin-left: -90px;
+padding-left: 20px;
+}
+
+.grd h5{font-size: 13px;
+padding-left: 10px;}
+
+.grd p{font-size: 13px;
+font-weight: 900;
+padding-left: 18px;margin-bottom: 200px;}
+
+
+.video{display: none;}
+
+.bb h1{font-size: 22px;}
+
+.bb p{font-size: 16px;
+width: 300px; 
+font-family: sans-serif;}
+
+
+.from h4{font-size: 15px;}
+
+
+.from img{width: 70px;
+height: 50px;}
+
+
+.from{margin-left: -142px;
+display: flex;
+background-color:rgb(237, 229, 206) ;
+margin-bottom: 10px;
+margin-top: 7px;
+}
+
+.grow{display:flex;
+  align-items: center;
+  padding-bottom: 70px;
+
+
+}
+
+.grow img{width: 20px;
+}
+
+
+.grow h3{font-size: 13px;
+}
+
+.grow span{font-size: 10px; }
+
+.ee{display: none;}
+
+footer p{font-size:13px;
+background-color:rgb(237, 229, 206) ;}
+
+} 
+
+@media only screen 
+  and (orientation: landscape) 
+  and (min-width: 200px) 
+  and (max-width: 768px) {.first img,h3{padding-left: 50px;}
+
+.grd{max-height: 200px;
+  margin-left: -50px;
+  padding-right: 250px;
+  padding-left: 20px;
+}
+
+  #from{margin-left: -20px;}
+  
+
+  
+  }
+
+
+@media (min-width:768px ) and (max-width:970px){
+  
+  
+  
+  .menu{font-size: 10px;
+  height:3vh;}
+
+ .parent p{display: none;}
+
+ .parent h1{font-size: 40px;}
+
+.butt{display: none;}
+.hero{
+height:770px;}
+
+
+
+   
+
+.arrow{background:black;
+margin-top: -8px;
+width: 30px;}
+
+
+.bg{display: none;}
+
+
+.parent h4{display: none;}
+ 
+.first{display:flex;
+  flex-direction: row;
+justify-content: center;
+margin-left: 40px;
+margin-right: 40px;
+border-radius:10px;
+margin-top: 20px;
+}
+
+.first p{display: none;}
+
+.first img{width: 40px;}
+
+
+.first h3{font-size: small;
+      
+}
+
+.image-card img:nth-child(2),
+.image-card img:nth-child(3),
+.image-card  img:nth-child(4)
+
+{display: none; }
+
+.image-card img:nth-child(1),
+.image-card img:nth-child(5)
+{width: 40%;
+margin-top: 30px;
+
+
+}
+
+.image-card{background-color:white;}
+
+.container{background-color:rgb(237, 229, 206);
+}
+
+.content h2{font-size: larger;
+padding-left: 20px;}
+
+.content p{padding-left: 15px;
+width:340px}
+
+.btn{display: none;}
+
+
+#sa{width: 100px;}
+
+#sa1{width: 130px;}
+
+#sa2{width: 160px;}
+
+.pp{font-family:'Roboto' 'sans-serif';
+font-size: 13px;}
+
+.more h1{font-size: larger;}
+
+.more button{display: none;}
+
+
+.grd img{width: 80px;}
+
+.grd h5,p{font-size: 12px;}
+
+.grd{padding-left:20px;}
+
+.video{display: none;}
+
+
+.rrr h1{ font-size: larger;
+  font-family:'Roboto' 'sans-serif'; 
+}
+
+
+
+.rrr p{ font-size: 14px;
+font-family:'Roboto' 'sans-serif';
+padding-left:20px ;}
+
+
+.from img{width: 80px;
+height: 50px;}
+
+.from {display: flex;
+padding: 30px;}
+
+.from h4{margin-left: -20px;}
+
+.grow{display:flex;
+  align-items: center;
+}
+
+.more p{font-size: 18px;
+font-family: sans-serif;}
+
+
+.grow h3{font-size: 13px;
+}
+
+.grow span{font-size: 10px; }
+} 
+
